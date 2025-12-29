@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Lalit Kumar  
+# 👋 Hi, I'm Lalit Gupta
 
 💻 Passionate about **Java | DSA | Web Development | Open Source**  
 🚀 Always learning, building, and solving problems.  
