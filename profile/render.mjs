@@ -39,6 +39,8 @@ const font = fs.readFileSync(
 );
 fs.mkdirSync("cards", { recursive: true });
 const photo = await sharp(c.photo).rotate().resize(1000).png().toBuffer();
+const [shadow, highlight] = c.portraitRange;
+const toneStep = (highlight - shadow) / 6;
 const [left, top, width] = c.crop.map((v) => Math.round(v * 1000));
 const pixels = await sharp(photo)
   .extract({ left, top, width, height: width })
@@ -154,7 +156,7 @@ for (const dark of [false, true]) {
           shades[
             Math.max(
               0,
-              Math.min(6, Math.round(dark ? (v - 33) / 23 : (180 - v) / 23)),
+              Math.min(6, Math.round(dark ? (v - shadow) / toneStep : (highlight - v) / toneStep)),
             )
           ];
     }
