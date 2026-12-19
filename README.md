@@ -1,43 +1,19 @@
-# 👋 Hi, I'm Lalit Gupta
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" src="profile/cards/header-light.svg" alt="Lalit · Full stack developer who builds cinematic portfolio sites. Bengaluru, India"></picture></p>
 
-💻 Passionate about **Java | DSA | Web Development | Open Source**  
-🚀 Always learning, building, and solving problems.  
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Build cinematic portfolio sites · today / Practice data structures and algorithms · this week / Ship CodeCompass updates · last month / Start learning to code · 2024"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Java, C++, Python, JavaScript, TypeScript, HTML5, CSS, React, Node.js, Spring Boot, MySQL, MongoDB, Git, GitHub, Docker, Vite"></picture></p>
 
-## 🌟 About Me
-- 🎓 Currently learning **Data Structures & Algorithms**  
-- 💡 Interested in **Software Development & System Design**  
-- 📚 Preparing for **CUET & coding interviews**  
-- ⚡ Fun fact: I love turning coffee ☕ into code!  
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 384, PRs 43, Issues 19, Stars 27, Repos 12 (Sample data)"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages · Java 42%, TypeScript 28%, JavaScript 16%, HTML 9%, CSS 5% (Sample data)"></picture></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="600 contributions · Current 4 days · Longest 12 days (Sample data)"></picture></p>
 
-## 🛠️ Tech Stack
-**Languages:**  
-`Java` `C++` `Python` `JavaScript`  
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" src="profile/cards/projects-light.svg" alt="Selected projects"></picture></p>
 
-**Tools & Frameworks:**  
-`Git & GitHub` `Spring Boot` `React.js` `Node.js`  
+<p align="center"><a href="https://github.com/guptalalit9528/FlowForge"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" src="profile/cards/project-1-light.svg" alt="FlowForge · Route purchase requests through approvals and audit each decision. Java"></picture></a> <a href="https://github.com/guptalalit9528/CodeCompass"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" src="profile/cards/project-2-light.svg" alt="CodeCompass · Explore code structure and branch AI conversations in one workspace. HTML"></picture></a></p>
 
-**Databases:**  
-`MySQL` `MongoDB`  
+<p align="center"><a href="https://github.com/guptalalit9528/SamarthLoan"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" src="profile/cards/project-3-light.svg" alt="SamarthLoan · Compare credit schemes and estimate repayments in a guided prototype. TypeScript"></picture></a> <a href="https://github.com/guptalalit9528/DSA-full-course"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img width="49%" src="profile/cards/project-4-light.svg" alt="DSA-full-course · Practice data structures and algorithms with Java exercises. Java"></picture></a></p>
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img width="23%" src="profile/cards/link-instagram-light.svg" alt="Instagram (not configured)"></picture> <a href="https://github.com/guptalalit9528"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img width="23%" src="profile/cards/link-github-light.svg" alt="GitHub"></picture></a> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img width="23%" src="profile/cards/link-linkedin-light.svg" alt="LinkedIn (not configured)"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img width="23%" src="profile/cards/link-email-light.svg" alt="Email (not configured)"></picture></p>
 
-## 📈 GitHub Stats
-![Lalit's GitHub stats](https://github-readme-stats.vercel.app/api?username=guptalalit9528&show_icons=true&theme=tokyonight)  
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=guptalalit9528&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Connect with Me
-- 🌐 [Portfolio](https://your-portfolio-link.com)  
-- 💼 [LinkedIn](https://linkedin.com/in/your-link)  
-- 🐦 [Twitter](https://twitter.com/your-handle)  
-- 📧 Email: your-email@example.com  
-
----
-
-⭐️ From [your-username](https://github.com/your-username)
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" src="profile/cards/footer-light.svg" alt="git push origin main · Everything up-to-date"></picture></p>

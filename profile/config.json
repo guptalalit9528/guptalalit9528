@@ -1,0 +1,81 @@
+{
+  "username": "guptalalit9528",
+  "name": "Lalit",
+  "role": "Full stack developer who builds cinematic portfolio sites.",
+  "location": "Bengaluru, India",
+  "photo": "avtar.jpeg",
+  "crop": [0.19, 0.099, 0.71],
+  "outline": [
+    [0, 0.51, 0.54],
+    [0.05, 0.35, 0.69],
+    [0.14, 0.26, 0.79],
+    [0.24, 0.22, 0.82],
+    [0.43, 0.24, 0.79],
+    [0.45, 0.2, 0.8],
+    [0.57, 0.22, 0.76],
+    [0.76, 0.22, 0.7],
+    [0.84, 0.28, 0.64],
+    [0.9, 0.38, 0.56],
+    [0.92, 0.46, 0.48]
+  ],
+  "about": [
+    ["Build cinematic portfolio sites", "today"],
+    ["Practice data structures and algorithms", "this week"],
+    ["Ship CodeCompass updates", "last month"],
+    ["Start learning to code", "2024"]
+  ],
+  "stack": [
+    "Java",
+    "C++",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "HTML5",
+    "CSS",
+    "React",
+    "Node.js",
+    "Spring Boot",
+    "MySQL",
+    "MongoDB",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Vite"
+  ],
+  "projects": [
+    [
+      "FlowForge",
+      "https://github.com/guptalalit9528/FlowForge",
+      "Route purchase requests through approvals and audit each decision.",
+      "Java",
+      ["Workflows", "Audit log"]
+    ],
+    [
+      "CodeCompass",
+      "https://github.com/guptalalit9528/CodeCompass",
+      "Explore code structure and branch AI conversations in one workspace.",
+      "HTML",
+      ["AST", "Spring Boot"]
+    ],
+    [
+      "SamarthLoan",
+      "https://github.com/guptalalit9528/SamarthLoan",
+      "Compare credit schemes and estimate repayments in a guided prototype.",
+      "TypeScript",
+      ["Fintech", "SIH"]
+    ],
+    [
+      "DSA-full-course",
+      "https://github.com/guptalalit9528/DSA-full-course",
+      "Practice data structures and algorithms with Java exercises.",
+      "Java",
+      ["DSA", "Practice"]
+    ]
+  ],
+  "links": {
+    "Instagram": "",
+    "GitHub": "https://github.com/guptalalit9528",
+    "LinkedIn": "",
+    "Email": ""
+  }
+}
