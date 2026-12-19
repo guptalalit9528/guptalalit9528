@@ -4,9 +4,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Java, C++, Python, JavaScript, TypeScript, HTML5, CSS, React, Node.js, Spring Boot, MySQL, MongoDB, Git, GitHub, Docker, Vite"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 384, PRs 43, Issues 19, Stars 27, Repos 12 (Sample data)"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages · Java 42%, TypeScript 28%, JavaScript 16%, HTML 9%, CSS 5% (Sample data)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 66, PRs 9, Issues 0, Stars 0, Repos 14"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Languages · TypeScript 47%, Java 37%, HTML 11%, JavaScript 1%, CSS 1%, Other 3%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="600 contributions · Current 4 days · Longest 12 days (Sample data)"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="81 contributions · Current 1 days · Longest 4 days"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" src="profile/cards/projects-light.svg" alt="Selected projects"></picture></p>
 
